@@ -10,4 +10,4 @@ def format_duration(minutes):
 if __name__ == "__main__":
     with open("minutes.txt", encoding="utf-8") as file:
         sessions = [int(line) for line in file if line.strip()]
-    print(f"За день: {format_duration(total_minutes(sessions))}")
+    print(f"Учебное время за день: {format_duration(total_minutes(sessions))}")
