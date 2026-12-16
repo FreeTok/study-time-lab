@@ -16,7 +16,7 @@ def average_minutes(sessions):
 def summary(sessions):
     duration = format_duration(total_minutes(sessions))
     return (
-        f"За день: {duration}\n"
+        f"Учебное время за день: {duration}\n"
         f"Занятий: {len(sessions)}\n"
         f"В среднем: {average_minutes(sessions):.1f} мин"
     )

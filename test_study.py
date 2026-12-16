@@ -29,5 +29,5 @@ class StudyTests(unittest.TestCase):
     def test_daily_summary(self):
         self.assertEqual(
             summary([25, 15, 30]),
-            "За день: 1 ч 10 мин\nЗанятий: 3\nВ среднем: 23.3 мин",
+            "Учебное время за день: 1 ч 10 мин\nЗанятий: 3\nВ среднем: 23.3 мин",
         )
