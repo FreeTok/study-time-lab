@@ -7,7 +7,22 @@ def format_duration(minutes):
     return f"{hours} ч {rest} мин"
 
 
+def average_minutes(sessions):
+    if not sessions:
+        return 0
+    return total_minutes(sessions) / len(sessions)
+
+
+def summary(sessions):
+    duration = format_duration(total_minutes(sessions))
+    return (
+        f"За день: {duration}\n"
+        f"Занятий: {len(sessions)}\n"
+        f"В среднем: {average_minutes(sessions):.1f} мин"
+    )
+
+
 if __name__ == "__main__":
     with open("minutes.txt", encoding="utf-8") as file:
         sessions = [int(line) for line in file if line.strip()]
-    print(f"За день: {format_duration(total_minutes(sessions))}")
+    print(summary(sessions))
